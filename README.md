@@ -63,25 +63,25 @@ OpenBridge 支撑开发者、爱好者与硬件合作伙伴在统一底座上完
 
 ## 自由度配置
 
-<table width="100%">
+<table width="90%">
   <thead>
     <tr>
-      <th width="210" align="center">身体部位</th>
-      <th width="260" align="center">名称</th>
-      <th width="170" align="right">自由度</th>
-      <th width="230" align="right">峰值力矩</th>
+      <th width="175" align="center">身体部位</th>
+      <th width="240" align="center">名称</th>
+      <th width="150" align="right">自由度</th>
+      <th width="215" align="right">峰值力矩</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td>手臂</td><td>肩部上下</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td>手臂</td><td>肩部前后</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td>手臂</td><td>肩部内外</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td>手臂</td><td>肘部上下</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td>腰部</td><td>腰部旋转</td><td align="right">1</td><td align="right">25 N·m</td></tr>
-    <tr><td>腿部</td><td>髋关节</td><td align="right">1</td><td align="right">55 N·m</td></tr>
-    <tr><td>腿部</td><td>大腿</td><td align="right">2</td><td align="right">25 N·m</td></tr>
-    <tr><td>腿部</td><td>膝盖</td><td align="right">1</td><td align="right">55 N·m</td></tr>
-    <tr><td>腿部</td><td>踝关节</td><td align="right">2</td><td align="right">25 N·m</td></tr>
+    <tr><td rowspan="4" align="center" valign="middle">手臂</td><td>肩部上下</td><td align="right">1</td><td align="right">10 N·m</td></tr>
+    <tr><td>肩部前后</td><td align="right">1</td><td align="right">10 N·m</td></tr>
+    <tr><td>肩部内外</td><td align="right">1</td><td align="right">10 N·m</td></tr>
+    <tr><td>肘部上下</td><td align="right">1</td><td align="right">10 N·m</td></tr>
+    <tr><td align="center" valign="middle">腰部</td><td>腰部旋转</td><td align="right">1</td><td align="right">25 N·m</td></tr>
+    <tr><td rowspan="4" align="center" valign="middle">腿部</td><td>髋关节</td><td align="right">1</td><td align="right">55 N·m</td></tr>
+    <tr><td>大腿</td><td align="right">2</td><td align="right">25 N·m</td></tr>
+    <tr><td>膝盖</td><td align="right">1</td><td align="right">55 N·m</td></tr>
+    <tr><td>踝关节</td><td align="right">2</td><td align="right">25 N·m</td></tr>
   </tbody>
 </table>
 

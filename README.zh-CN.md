@@ -99,7 +99,6 @@ Zeroth Bridge「小桥」面向展示、教育、遥操及小物体交互，也�
   <img src="images/4.1-structure.png" alt="Zeroth Bridge body structure" width="640" />
 </p>
 
-硬件介绍文档与结构件 STEP 文件见[硬件仓库](https://github.com/Zeroth-OpenBridge/OpenBridge-Hardware-Hub)。
 
 ---
 

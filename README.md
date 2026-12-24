@@ -11,9 +11,9 @@
 | 类别 | 仓库 | 主要内容 |
 | --- | --- | --- |
 | 1. 产品介绍 | OpenBridge（本仓库） | [基础介绍](#产品概述)、仓库介绍 |
-| 2. 硬件仓库 | [OpenBridge-Hardware-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Hardware-Hub) | 硬件介绍文档、结构件 STEP 文件 |
-| 3. 软件仓库 | [OpenBridge-Software-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Software-Hub) | 软件版本与发布说明（Release Notes）、升级镜像、刷机镜像、工具包、SDK、OTA、Pico APK |
-| 4. 训练工程 | [OpenBridge-Training-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Training-Hub) | 行走 Demo 的训练工程、Sim to Sim 仿真验证 |
+| 2. 硬件仓库 | [OpenBridge-Hardware-Hub](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub) | 硬件介绍文档、结构件 STEP 文件 |
+| 3. 软件仓库 | [OpenBridge-Software-Hub](https://github.com/ZerothRobot/OpenBridge-Software-Hub) | 软件版本与发布说明（Release Notes）、升级镜像、刷机镜像、工具包、SDK、OTA、Pico APK |
+| 4. 训练工程 | [OpenBridge-Training-Hub](https://github.com/ZerothRobot/OpenBridge-Training-Hub) | 行走 Demo 的训练工程、Sim to Sim 仿真验证 |
 
 ---
 

@@ -2,16 +2,16 @@
 
 **OpenBridge** 是元点机器人的开源生态。机器人本体为**小桥（Zeroth Bridge）**。
 
-本仓库为产品整体介绍，包含小桥的[基础介绍](#产品概述)、[开源仓库介绍](#仓库介绍)等。
+本仓库为产品整体介绍，包含小桥的基础介绍、开源仓库介绍等。
 
-**文档版本** V1.0　
+**文档版本** V1.0　  
 **适用机型** 小桥 / Zeroth Bridge
 
 ## 仓库介绍
 
 | 类别 | 仓库 | 主要内容 |
 | --- | --- | --- |
-| 1. 产品介绍 | OpenBridge（本仓库） | [基础介绍](#产品概述)、仓库介绍 |
+| 1. 产品介绍 | OpenBridge（本仓库） | 基础介绍、仓库介绍 |
 | 2. 硬件仓库 | [OpenBridge-Hardware-Hub](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub) | 硬件介绍文档、结构件 STEP 文件 |
 | 3. 软件仓库 | [OpenBridge-Software-Hub](https://github.com/ZerothRobot/OpenBridge-Software-Hub) | 软件版本与发布说明（Release Notes）、升级镜像、刷机镜像、工具包、SDK、OTA、Pico APK |
 | 4. 训练工程 | [OpenBridge-Training-Hub](https://github.com/ZerothRobot/OpenBridge-Training-Hub) | 行走 Demo 的训练工程、Sim to Sim 仿真验证 |
@@ -63,17 +63,27 @@ OpenBridge 支撑开发者、爱好者与硬件合作伙伴在统一底座上完
 
 ## 自由度配置
 
-| 身体部位 | 名称 | 自由度 | 峰值力矩 |
-| --- | --- | ---: | ---: |
-| 手臂 | 肩部上下 | 1 | 10 N·m |
-| 手臂 | 肩部前后 | 1 | 10 N·m |
-| 手臂 | 肩部内外 | 1 | 10 N·m |
-| 手臂 | 肘部上下 | 1 | 10 N·m |
-| 腰部 | 腰部旋转 | 1 | 25 N·m |
-| 腿部 | 髋关节 | 1 | 55 N·m |
-| 腿部 | 大腿 | 2 | 25 N·m |
-| 腿部 | 膝盖 | 1 | 55 N·m |
-| 腿部 | 踝关节 | 2 | 25 N·m |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="210" align="center">身体部位</th>
+      <th width="260" align="center">名称</th>
+      <th width="170" align="right">自由度</th>
+      <th width="230" align="right">峰值力矩</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>手臂</td><td>肩部上下</td><td align="right">1</td><td align="right">10 N·m</td></tr>
+    <tr><td>手臂</td><td>肩部前后</td><td align="right">1</td><td align="right">10 N·m</td></tr>
+    <tr><td>手臂</td><td>肩部内外</td><td align="right">1</td><td align="right">10 N·m</td></tr>
+    <tr><td>手臂</td><td>肘部上下</td><td align="right">1</td><td align="right">10 N·m</td></tr>
+    <tr><td>腰部</td><td>腰部旋转</td><td align="right">1</td><td align="right">25 N·m</td></tr>
+    <tr><td>腿部</td><td>髋关节</td><td align="right">1</td><td align="right">55 N·m</td></tr>
+    <tr><td>腿部</td><td>大腿</td><td align="right">2</td><td align="right">25 N·m</td></tr>
+    <tr><td>腿部</td><td>膝盖</td><td align="right">1</td><td align="right">55 N·m</td></tr>
+    <tr><td>腿部</td><td>踝关节</td><td align="right">2</td><td align="right">25 N·m</td></tr>
+  </tbody>
+</table>
 
 ---
 

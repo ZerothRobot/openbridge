@@ -1,123 +1,129 @@
 # OpenBridge
 
-**Chinese version (attachment):** [README.zh-CN.md](README.zh-CN.md)
+元点机器人开源生态。机器人本体 = 小桥 = Zeroth Bridge。
 
-The open-source ecosystem of Zeroth Robotics. Robot body = 小桥 = Zeroth Bridge.
+本仓库为**产品整体介绍**，包含小桥的基础介绍、仓库介绍和第一个 Demo。
 
-This repository is the **product overview**. Open-source content is organized into three Hubs:
+文档版本：V1.0  
+适用机型：小桥 / Zeroth Bridge
 
-| Repository | Hub | Description |
+## 仓库介绍
+
+| 目录 | 仓库 | 主要内容 |
 | --- | --- | --- |
-| [OpenBridge-Robot-Hub](https://github.com/ZerothOpenBridge/OpenBridge-Robot-Hub) | Robot Hub | Connects the robot to the hardware boundary: device integration, environment setup, and enclosure / interface / accessory specifications |
-| [OpenBridge-Skill-Hub](https://github.com/ZerothOpenBridge/OpenBridge-Skill-Hub) | Skill Hub | Skill development: SDK, API, skill templates, and official examples |
-| [OpenBridge-Simulation-Hub](https://github.com/ZerothOpenBridge/OpenBridge-Simulation-Hub) | Simulation Hub | Simulation and validation: simulation examples, getting-started code, debugging, and FAQs |
-
-Document version: V1.0  
-Applicable model: 小桥 / Zeroth Bridge
+| 1. 产品介绍 | OpenBridge（本仓库） | [基础介绍](#产品概述)、仓库介绍、[第一个 Demo](#第一个-demo) |
+| 2. 硬件仓库 | [OpenBridge-Hardware-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Hardware-Hub) | 硬件介绍文档、结构件 STEP 文件 |
+| 3. 软件仓库 | [OpenBridge-Software-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Software-Hub) | 软件版本与发布说明（Release Notes）、升级镜像、刷机镜像、工具包、SDK、OTA、Pico APK |
+| 4. 训练工程 | [OpenBridge-Training-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Training-Hub) | 行走 Demo 的训练工程、Sim to Sim 仿真验证 |
 
 ---
 
-## Product Overview
+## 产品概述
 
 <p align="center">
-  <img src="images/1.1-product-overview.jpg" alt="Zeroth Bridge robot" width="560" />
+  <img src="images/1.1-product-overview.jpg" alt="Zeroth Bridge 小桥机器人" width="560" />
 </p>
 
-The open-source system has two parts: the OpenBridge developer ecosystem, and the hardware body Zeroth Bridge (小桥). The brand entity is Zeroth Robotics.
+开源体系由两部分构成：OpenBridge 开发者生态，以及硬件本体 Zeroth Bridge「小桥」。品牌主体为元点机器人。
 
-OpenBridge is the first fully open-source ecosystem for developers in embodied intelligence. Built around a highly usable embodied robot, it aims to create an open, collaborative developer platform where creators worldwide can jointly build, share, and co-create robot capabilities.
+OpenBridge 是首个面向具身智能领域开发者的全开源生态，旨在基于最好用的具身本体，打造开放协作的开发者平台，支持全球创作者共建、共享、共创机器人能力。
 
-- Platform: a collaborative platform for robot innovation. Its core value is lowering the barrier to embodied-robot development and skill creation, not building closed technical moats.
-- Foundation: unified development tools, shared training resources, and the Skill Hub marketplace — a standardized collaboration base for developers, enthusiasts, and hardware partners.
-- Community: robot skills and technical solutions are freely shared, reused, and iterated in the community, so participants help each other grow and collective creation advances the field.
+- 平台属性：机器人创新协作平台，核心价值是降低具身机器人开发与技能创作的门槛，而非构建封闭的技术壁垒。
+- 核心载体：提供统一开发工具、共享训练资源与 Skill Hub 技能广场，为开发者、爱好者、硬件合作伙伴提供标准化的协作底座。
+- 社区理念：鼓励机器人技能与技术方案在社区内自由分享、复用迭代，让参与者彼此促进、共同成长，以群体共创推动行业整体进步。
 
-Zeroth Bridge (小桥) is designed for demonstrations, education, teleoperation, and small-object interaction, and is also suitable for home deployment: it can be carried with one hand, is quiet and lightweight, poses less risk to furniture and people, and does not require a lab-grade space. OpenBridge enables developers, enthusiasts, and hardware partners to create skills, share training resources, and collaborate on a unified foundation.
+Zeroth Bridge「小桥」面向展示、教育、遥操及小物体交互，也适配家庭部署：单手可拎取，低噪、轻量化，对家具和人员的潜在伤害更低，无需实验室级场地。OpenBridge 支撑开发者、爱好者与硬件合作伙伴在统一底座上完成技能创作、训练资源共享与社区协作。
 
 ---
 
-## Appearance and Structure
+## 整机外观与结构
 
 <p align="center">
-  <img src="images/2.1-appearance.png" alt="Zeroth Bridge appearance" width="48%" />
-  <img src="images/2.1-appearance-alt.png" alt="Zeroth Bridge appearance" width="60%" />
+  <img src="images/2.1-appearance.png" alt="Zeroth Bridge 整机外观" width="48%" />
+  <img src="images/2.1-appearance-alt.png" alt="Zeroth Bridge 整机外观" width="60%" />
 </p>
 
 ---
 
-## Specifications
+## 整机规格
 
-| Key spec | Requirement | Notes |
+| 核心参数 | 参数需求 | 说明 |
 | --- | --- | --- |
-| Overall height | 85 cm | Currently an ~80 cm-class small humanoid, suited to demonstrations, education, teleoperation, and small-object interaction |
-| Shoulder height | 73 cm | Suited to low tabletops, children's desks, and near-floor motion demos; not suited to fine manipulation at adult kitchen counters |
-| Hip / base height | 50 cm | Determines gait center of mass, fall height, and safety-test bounds; more readily conveys an equal, reliable tool or assistant |
-| Leg length | ~50 cm | Structural segment length affects routing, enclosure, and mechanical stacking; Z-axis projected length affects standing height and gait |
-| Arm length | 30–40 cm, with a two-finger gripper | Currently closer to a short-arm motion demo / teleoperation validation platform; visually at home in a living space, without a sense of intimidation |
-| Shoulder width | 13 cm between joint centers | Shoulder width is controlled without sacrificing self-collision clearance, reducing encroachment on the arm workspace |
-| Overall mass | ~10 kg | Lightweight and highly dynamic |
+| 整机高度 | 85 cm | 适合展示、教育、遥操和小物体交互 |
+| 肩膀高度 | 73 cm | 适合低台面、儿童桌、地面附近动作展示，不适合成人厨房台面精细操作 |
+| 髋 / 基座高度 | 50 cm | 决定步态质心、摔倒高度和安全测试边界；更易形成平等、可靠的工具或助手感 |
+| 腿部长度 | 约 50 cm | 结构段长度影响布线、外壳与机械堆叠；Z 向投影长度影响站立高度和步态 |
+| 手臂长度 | 30–40 cm，带二指夹爪 | 当前更接近短臂动作展示 / 遥操验证平台；视觉上融入家居，无压迫感 |
+| 肩宽 | 关节中心距离 13 cm | 在不牺牲自碰撞空间的情况下控制肩宽，减少手臂工作空间侵占 |
+| 整机质量 | 13 kg | 轻量化、高动态 |
 
 ---
 
-## Degrees of Freedom
+## 自由度配置
 
-| Body region | Joint | DoF | Peak torque |
-| --- | --- | --- | --- |
-| Arms | Shoulder up/down | 1 | 10 N·m |
-|  | Shoulder front/back | 1 | 10 N·m |
-|  | Shoulder in/out | 1 | 10 N·m |
-|  | Elbow up/down | 1 | 10 N·m |
-| Waist | Waist rotation | 1 | 25 N·m |
-| Legs | Hip | 1 | 55 N·m |
-|  | Thigh | 2 | 25 N·m |
-|  | Knee | 1 | 55 N·m |
-|  | Ankle | 2 | 25 N·m |
-
----
-
-## Motion and Task Capabilities
-
-- Walking / motion speed: 0.2 m/s
-- Payload: add-ons can be mounted on the body
-- Tasks: demonstration, education, teleoperation, and small-object interaction; covers motion demos and development validation
-- Currently stable: standing, walking, backflip, low-difficulty dance, and Mongolian dance
-
-Teleoperation includes three modes: basic remote control, VR upper-body following, and WBC whole-body synchronization. The full stack is wireless: the controller and VR connect over Bluetooth, while application traffic rides on Wi-Fi; with stable networks at both ends, control can be performed across regions. The current version ships with IMU and motor-internal feedback only — no LiDAR or cameras; the corresponding hardware interfaces are reserved.
+<table>
+  <thead>
+    <tr><th>身体部位</th><th>名称</th><th>自由度</th><th>峰值力矩</th></tr>
+  </thead>
+  <tbody>
+    <tr><td rowspan="4" align="center" valign="middle">手臂</td><td>肩部上下</td><td>1</td><td>10 N·m</td></tr>
+    <tr><td>肩部前后</td><td>1</td><td>10 N·m</td></tr>
+    <tr><td>肩部内外</td><td>1</td><td>10 N·m</td></tr>
+    <tr><td>肘部上下</td><td>1</td><td>10 N·m</td></tr>
+    <tr><td align="center">腰部</td><td>腰部旋转</td><td>1</td><td>25 N·m</td></tr>
+    <tr><td rowspan="4" align="center" valign="middle">腿部</td><td>髋关节</td><td>1</td><td>55 N·m</td></tr>
+    <tr><td>大腿</td><td>2</td><td>25 N·m</td></tr>
+    <tr><td>膝盖</td><td>1</td><td>55 N·m</td></tr>
+    <tr><td>踝关节</td><td>2</td><td>25 N·m</td></tr>
+  </tbody>
+</table>
 
 ---
 
-## Mechanical Structure
+## 运动与作业能力
 
-A compact humanoid with a slender body. Key dimensions and mass follow the specification table (85 cm / ~10 kg). The chest shell is soft TPU.
+- 行走 / 运动速度：0.2 m/s
+- 负载能力：本体上可进行加装
+- 作业任务：展示、教育、遥操和小物体交互；可覆盖动作演示与开发验证
+- 当前已稳定：站立、行走、后手翻、低难度舞蹈与蒙古舞
+
+遥操作含基础遥控、VR 上半身跟随、WBC 全身同步三类。全链路无线：手柄与 VR 经蓝牙连接，业务传输依托 WiFi，两端网络稳定即可跨地域控制。当前版本标配为 IMU 与电机内部反馈，不搭载激光雷达、摄像头；相关硬件接口已预留。
+
+---
+
+## 机械本体整体结构设计
+
+小型人形，机身苗条。关键尺寸与质量以整机规格表为准（85 cm / 13 kg）。胸壳为 TPU 软质材料。
 
 <p align="center">
   <img src="images/4.1-structure.png" alt="Zeroth Bridge body structure" width="640" />
 </p>
 
-For detailed drawings, and assembly instructions, see [Robot Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub).
+---
+
+## 开源怎么用
+
+区别于只开放部分软件的半开源，OpenBridge 为全面开源：无额外限制级 SDK / API。
+
+1. 从本仓库的[产品概述](#产品概述)了解小桥，按[仓库介绍](#仓库介绍)查找开发资料。
+2. 查看硬件说明或下载结构件 STEP 文件，请前往[硬件仓库](https://github.com/Zeroth-OpenBridge/OpenBridge-Hardware-Hub)。
+3. 开发或升级软件时，先在[软件仓库](https://github.com/Zeroth-OpenBridge/OpenBridge-Software-Hub)查看对应版本的发布说明，再按需获取 SDK、工具包、软件镜像、OTA 或 Pico APK。
+4. 训练行走策略或进行 Sim to Sim 验证，请前往[训练工程](https://github.com/Zeroth-OpenBridge/OpenBridge-Training-Hub)查看行走 Demo。
+
+鼓励在社区内分享与复用技能；硬件接口已预留，支持 DIY、外观改造与第三方硬件接入。
+
+各仓库用 `CHANGELOG.md` 记录每一版的发布说明（Release Notes）。
 
 ---
 
-## How to Use the Open-Source Materials
+## 第一个 Demo
 
-Unlike projects that only open part of the software, OpenBridge is fully open-source: there is no extra restricted-tier SDK or API.
-
-1. Start with this repository to understand the product and the scope of what is open-sourced.
-2. Connecting the robot to the hardware boundary: see [Robot Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub).
-3. Skill development: see [Skill Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Skill-Hub).
-4. Simulation and validation: see [Simulation Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Simulation-Hub).
-
-Sharing and reusing skills in the community is encouraged. Hardware interfaces are already reserved, supporting DIY, appearance mods, and third-party hardware.
-
-Each repository uses `CHANGELOG.md` to record release notes for every version.
+示例代码、运行环境、操作步骤和预期结果待补充。
 
 ---
 
-## Roadmap
+## 后续计划
 
-We will continue to improve development tools, shared training resources, and Skill Hub. Images, engineering details, and materials not yet in the repositories will be added over time.
+持续完善开发工具、共享训练资源与 Skill Hub。图片、工程细节与尚未放入仓库的资料后续补齐。
 
-The license is [GNU General Public License v3.0](LICENSE). If you build or modify a complete robot yourself, please assess the risks of close-to-people use and high-dynamic motion on your own.
-
----
-
-**Chinese version (attachment):** [README.zh-CN.md](README.zh-CN.md)
+许可证为 [GNU 通用公共许可证 v3.0（GPL-3.0）](LICENSE)。自制或改装整机请自行评估近人使用与高动态动作风险。

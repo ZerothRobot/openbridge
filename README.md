@@ -42,7 +42,6 @@ OpenBridge 支撑开发者、爱好者与硬件合作伙伴在统一底座上完
 
 <p align="center">
   <img src="images/2.1-appearance.png" alt="Zeroth Bridge 整机外观（图 1）" width="48%" />
-  <img src="images/2.1-appearance-alt.png" alt="Zeroth Bridge 整机外观（图 2）" width="48%" />
 </p>
 
 ---

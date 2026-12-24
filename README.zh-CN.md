@@ -2,16 +2,19 @@
 
 元点机器人开源生态。机器人本体 = 小桥 = Zeroth Bridge。
 
-本仓库为**产品整体介绍**。开源内容按三个 Hub 划分：
-
-| 仓库 | Hub | 说明 |
-| --- | --- | --- |
-| [OpenBridge-Robot-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub) | Robot Hub | 连接机器人与硬件边界：设备接入、环境配置、外壳 / 接口 / 配件规范 |
-| [OpenBridge-Skill-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Skill-Hub) | Skill Hub | 技能开发仓库：SDK、API、技能模板与官方示例 |
-| [OpenBridge-Simulation-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Simulation-Hub) | Simulation Hub | 仿真与验证仓库：仿真示例、开箱代码、调试与常见问题 |
+本仓库为**产品整体介绍**，包含小桥的基础介绍、仓库介绍和第一个 Demo。
 
 文档版本：V1.0  
 适用机型：小桥 / Zeroth Bridge
+
+## 仓库介绍
+
+| 目录 | 仓库 | 主要内容 |
+| --- | --- | --- |
+| 1. 产品介绍 | OpenBridge（本仓库） | [基础介绍](#产品概述)、仓库介绍、[第一个 Demo](#第一个-demo) |
+| 2. 硬件仓库 | [OpenBridge-Hardware-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Hardware-Hub) | 硬件介绍文档、结构件 STEP 文件 |
+| 3. 软件仓库 | [OpenBridge-Software-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Software-Hub) | 软件版本与发布说明（Release Notes）、升级镜像、刷机镜像、工具包、SDK、OTA、Pico APK |
+| 4. 训练工程 | [OpenBridge-Training-Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Training-Hub) | 行走 Demo 的训练工程、Sim to Sim 仿真验证 |
 
 ---
 
@@ -46,7 +49,7 @@ Zeroth Bridge「小桥」面向展示、教育、遥操及小物体交互，也�
 
 | 核心参数 | 参数需求 | 说明 |
 | --- | --- | --- |
-| 整机高度 | 85 cm | 当前为约 80 cm 级小人形，适合展示、教育、遥操和小物体交互 |
+| 整机高度 | 85 cm | 小人形，适合展示、教育、遥操和小物体交互 |
 | 肩膀高度 | 73 cm | 适合低台面、儿童桌、地面附近动作展示，不适合成人厨房台面精细操作 |
 | 髋 / 基座高度 | 50 cm | 决定步态质心、摔倒高度和安全测试边界；更易形成平等、可靠的工具或助手感 |
 | 腿部长度 | 约 50 cm | 结构段长度影响布线、外壳与机械堆叠；Z 向投影长度影响站立高度和步态 |
@@ -91,7 +94,7 @@ Zeroth Bridge「小桥」面向展示、教育、遥操及小物体交互，也�
   <img src="images/4.1-structure.png" alt="Zeroth Bridge body structure" width="640" />
 </p>
 
-更细的图纸、BOM 与装配说明见 [Robot Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub)。
+硬件介绍文档与结构件 STEP 文件见[硬件仓库](https://github.com/Zeroth-OpenBridge/OpenBridge-Hardware-Hub)。
 
 ---
 
@@ -99,14 +102,20 @@ Zeroth Bridge「小桥」面向展示、教育、遥操及小物体交互，也�
 
 区别于只开放部分软件的半开源，OpenBridge 为全面开源：无额外限制级 SDK / API。
 
-1. 先读本仓库，了解产品和开源范围。
-2. 连接机器人与硬件边界：见 [Robot Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub)。
-3. 技能开发：见 [Skill Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Skill-Hub)。
-4. 仿真与验证：见 [Simulation Hub](https://github.com/Zeroth-OpenBridge/OpenBridge-Simulation-Hub)。
+1. 从本仓库的[产品概述](#产品概述)了解小桥，按[仓库介绍](#仓库介绍)查找开发资料。
+2. 查看硬件说明或下载结构件 STEP 文件，请前往[硬件仓库](https://github.com/Zeroth-OpenBridge/OpenBridge-Hardware-Hub)。
+3. 开发或升级软件时，先在[软件仓库](https://github.com/Zeroth-OpenBridge/OpenBridge-Software-Hub)查看对应版本的发布说明，再按需获取 SDK、工具包、软件镜像、OTA 或 Pico APK。
+4. 训练行走策略或进行 Sim to Sim 验证，请前往[训练工程](https://github.com/Zeroth-OpenBridge/OpenBridge-Training-Hub)查看行走 Demo。
 
 鼓励在社区内分享与复用技能；硬件接口已预留，支持 DIY、外观改造与第三方硬件接入。
 
-各仓库用 `CHANGELOG.md` 记录每一版 ReleaseNote。
+各仓库用 `CHANGELOG.md` 记录每一版的发布说明（Release Notes）。
+
+---
+
+## 第一个 Demo
+
+示例代码、运行环境、操作步骤和预期结果待补充。
 
 ---
 

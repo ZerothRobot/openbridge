@@ -85,23 +85,23 @@ Zeroth Bridge is designed for demonstrations, education, teleoperation, and hand
 
 ## Degrees of Freedom
 
+Zeroth Bridge has **21 degrees of freedom (DoF)** across the arms (4 each, 8 total), waist (1), and legs (6 each, 12 total). The table shows one arm, the waist, and one leg.
+
 <table width="90%">
   <thead>
     <tr>
-      <th width="175" align="center">Body region</th>
-      <th width="240" align="center">Joint or movement</th>
-      <th width="150" align="right">DoF</th>
-      <th width="215" align="right">Peak torque</th>
+      <th width="150" align="center">Body part</th>
+      <th width="320" align="center">Joint</th>
+      <th width="120" align="right">DoF</th>
+      <th width="190" align="right">Torque per axis</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td rowspan="4" align="center" valign="middle">Arm</td><td>Shoulder (up/down)</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td>Shoulder (forward/backward)</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td>Shoulder (inward/outward)</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td>Elbow (up/down)</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td align="center" valign="middle">Waist</td><td>Waist rotation</td><td align="right">1</td><td align="right">25 N·m</td></tr>
-    <tr><td rowspan="4" align="center" valign="middle">Leg</td><td>Hip</td><td align="right">1</td><td align="right">55 N·m</td></tr>
-    <tr><td>Thigh</td><td align="right">2</td><td align="right">25 N·m</td></tr>
+    <tr><td rowspan="2" align="center" valign="middle">One arm</td><td>Shoulder</td><td align="right">3</td><td align="right">10 N·m</td></tr>
+    <tr><td>Elbow</td><td align="right">1</td><td align="right">10 N·m</td></tr>
+    <tr><td align="center" valign="middle">Waist</td><td>Waist</td><td align="right">1</td><td align="right">25 N·m</td></tr>
+    <tr><td rowspan="4" align="center" valign="middle">One leg</td><td rowspan="2" valign="middle">Hip</td><td align="right">1</td><td align="right">55 N·m</td></tr>
+    <tr><td align="right">2</td><td align="right">25 N·m</td></tr>
     <tr><td>Knee</td><td align="right">1</td><td align="right">55 N·m</td></tr>
     <tr><td>Ankle</td><td align="right">2</td><td align="right">25 N·m</td></tr>
   </tbody>

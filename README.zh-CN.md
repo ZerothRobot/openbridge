@@ -65,7 +65,7 @@ OpenBridge 支撑开发者、爱好者与硬件合作伙伴在统一底座上完
 
 ---
 
-## 产品外观
+## 整机外观
 
 <p align="center">
   <img src="images/2.1-appearance.png" alt="Zeroth Bridge 整机外观（图 1）" width="48%" />
@@ -80,7 +80,7 @@ OpenBridge 支撑开发者、爱好者与硬件合作伙伴在统一底座上完
 | 整机高度 | 88 cm | 适合展示、教育、遥操和小物体交互 |
 | 肩膀高度 | 72 cm | 适合在低台面、儿童桌和地面附近展示动作 |
 | 髋部高度 | 46 cm | 决定步态质心、摔倒高度和安全测试边界，也更容易给人平等、可靠的助手感 |
-| 腿部长度 | 约 46 cm | 腿长约占整机高度的一半 |
+| 腿部长度 | 约 46 cm | 结构段长度影响布线、外壳与机械堆叠，Z 向投影长度影响站立高度和步态 |
 | 手臂长度 | 31.5 cm（含拳头） | 短臂动作展示与遥操验证平台，视觉上融入家居，无压迫感 |
 | 肩宽 | 22 cm | 在保留自碰撞避让空间的同时，减少对手臂工作空间的占用 |
 | 整机质量 | 13 kg | 轻量化 |
@@ -89,24 +89,24 @@ OpenBridge 支撑开发者、爱好者与硬件合作伙伴在统一底座上完
 
 ## 自由度配置
 
+小桥整机共有 **21 个自由度**，其中双臂共 8 个（每侧 4 个），腰部 1 个，双腿共 12 个（每侧 6 个）。下表按单侧列出手臂和腿部的关节配置，腰部单列。
+
 <table width="90%">
   <thead>
     <tr>
-      <th width="175" align="center">身体部位</th>
-      <th width="240" align="center">名称</th>
-      <th width="150" align="right">自由度</th>
-      <th width="215" align="right">峰值力矩</th>
+      <th width="150" align="center">身体部位</th>
+      <th width="320" align="center">名称</th>
+      <th width="120" align="right">自由度</th>
+      <th width="190" align="right">单轴扭矩</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td rowspan="4" align="center" valign="middle">手臂</td><td>肩部上下</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td>肩部前后</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td>肩部内外</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td>肘部上下</td><td align="right">1</td><td align="right">10 N·m</td></tr>
-    <tr><td align="center" valign="middle">腰部</td><td>腰部旋转</td><td align="right">1</td><td align="right">25 N·m</td></tr>
-    <tr><td rowspan="4" align="center" valign="middle">腿部</td><td>髋关节</td><td align="right">1</td><td align="right">55 N·m</td></tr>
-    <tr><td>大腿</td><td align="right">2</td><td align="right">25 N·m</td></tr>
-    <tr><td>膝盖</td><td align="right">1</td><td align="right">55 N·m</td></tr>
+    <tr><td rowspan="2" align="center" valign="middle">单臂</td><td>肩关节</td><td align="right">3</td><td align="right">10 N·m</td></tr>
+    <tr><td>肘关节</td><td align="right">1</td><td align="right">10 N·m</td></tr>
+    <tr><td align="center" valign="middle">腰部</td><td>腰关节</td><td align="right">1</td><td align="right">25 N·m</td></tr>
+    <tr><td rowspan="4" align="center" valign="middle">单腿</td><td rowspan="2" valign="middle">髋关节</td><td align="right">1</td><td align="right">55 N·m</td></tr>
+    <tr><td align="right">2</td><td align="right">25 N·m</td></tr>
+    <tr><td>膝关节</td><td align="right">1</td><td align="right">55 N·m</td></tr>
     <tr><td>踝关节</td><td align="right">2</td><td align="right">25 N·m</td></tr>
   </tbody>
 </table>
@@ -163,3 +163,5 @@ OpenBridge 全面开源，不另设受限级别的 SDK 或 API。
 ## 许可证
 
 Apache-2.0，详见 [LICENSE](LICENSE) 文件。
+
+> **安全提示**　自制或改装整机时，请自行评估近人使用与高动态动作的风险。

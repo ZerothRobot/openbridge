@@ -1,7 +1,7 @@
 # OpenBridge
+**简体中文** | [English](./README.en.md)
 
 **OpenBridge** 是元点机器人的开源生态。机器人本体为**小桥（Zeroth Bridge）**。
-
 本仓库为产品整体介绍，包含小桥的基础介绍、开源仓库介绍等。
 
 **文档版本** V1.0　  
